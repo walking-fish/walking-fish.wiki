@@ -3,8 +3,8 @@
 - Try to talk to the dancers at some point - though their schedules may make this challenging
 - CarWow PM - may be an opportunity to build something with him
 - Clarifying the app idea:
- - Landing page - public - user sees page with image
- - Form upload (image/video) - private/dancers - like a WordPress for dancers - secret URL
+  - Landing page - public - user sees page with image
+  - Form upload (image/video) - private/dancers - like a WordPress for dancers - secret URL
 - Testing - slack: coder writes own tests
 - Address ways of working on Slack
 - Write descriptive PRs - maybe use a PR template? 
